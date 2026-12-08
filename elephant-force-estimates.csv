@@ -1,0 +1,10 @@
+elephant_type,representative_adult_male_mass_kg,elephant_count,group_mass_kg,minimum_static_support_force_kN
+African savanna,6000,1,6000,58.9
+African savanna,6000,2,12000,117.7
+African savanna,6000,3,18000,176.6
+Asian,3600,1,3600,35.3
+Asian,3600,2,7200,70.6
+Asian,3600,3,10800,105.9
+African forest,2000,1,2000,19.6
+African forest,2000,2,4000,39.2
+African forest,2000,3,6000,58.9
